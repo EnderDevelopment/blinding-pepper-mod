@@ -1,0 +1,23 @@
+modLoader="javafml"
+loaderVersion="[61,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="pepperspray"
+version="1.0.0"
+displayName="Pepper Spray"
+description="A pepper spray item that releases a blinding gas cloud."
+
+[[dependencies.pepperspray]]
+modId="forge"
+mandatory=true
+versionRange="[61,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.pepperspray]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.21.11,)"
+ordering="NONE"
+side="BOTH"
